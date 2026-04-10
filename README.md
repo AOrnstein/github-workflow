@@ -1,6 +1,6 @@
 # GitHub Workflow
 
-In this workshop, you will practice using `git` to version control your projects.
+In this workshop, you will practice using `git` to version control your projects. This is nothing permanent, except change.
 You will also learn some best practices on how to collaborate with other
 developers on code using GitHub.
 
