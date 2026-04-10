@@ -1,5 +1,6 @@
 # GitHub Workflow
 
+In this workshop, you will practice using `git` to version control your projects. This is nothing permanent, except change.
 To improve is to change.
 
 In this workshop, you will practice using `git` to version control your projects.
